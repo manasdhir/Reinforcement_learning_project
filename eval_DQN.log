@@ -1,0 +1,12 @@
+nohup: ignoring input
+/home/manas/INVERTED PENDULUM/INVERTED PENDULUM/.venv/lib/python3.13/site-packages/scipy/stats/_distn_infrastructure.py:2323: RuntimeWarning: invalid value encountered in multiply
+  lower_bound = _a * scale + loc
+/home/manas/INVERTED PENDULUM/INVERTED PENDULUM/.venv/lib/python3.13/site-packages/scipy/stats/_distn_infrastructure.py:2324: RuntimeWarning: invalid value encountered in multiply
+  upper_bound = _b * scale + loc
+Evaluation Results
+Mean Reward: 500.0
+Std Reward: 0.0
+Min Reward: 500.0
+Max Reward: 500.0
+95% CI: (nan, nan)
+{'mean_reward': 500.0, 'std_reward': 0.0, 'min_reward': 500.0, 'max_reward': 500.0, 'ci_lower': nan, 'ci_upper': nan}
